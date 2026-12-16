@@ -16,19 +16,19 @@ Reproduire fidèlement les cinq maquettes **en HTML et CSS uniquement** (pas de 
 
 ## 📋 Vue d'ensemble
 
-| Défi | Niveau | Ce qu'il faut réaliser | Résultat | Code source |
-| :--- | :---: | :--- | :---: | :---: |
-| **1 — Carte QR code** | ⭐ | Une carte centrée au milieu de la page | [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge1/) | [📂 Voir le code](./Challenge1) |
-| **2 — Profil et liens** | ⭐ | Une carte de profil avec cinq liens empilés | [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge2/) | [📂 Voir le code](./Challenge2) |
-| **3 — En-tête et bannière** | ⭐⭐ | Un en-tête avec logo et menu, puis une bannière | [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge3/) | [📂 Voir le code](./Challenge3) |
-| **4 — Page recette** | ⭐⭐⭐ | Une fiche recette en deux colonnes | [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge4/) | [📂 Voir le code](./Challenge4) |
-| **5 — Grille de tarifs** | ⭐⭐⭐ | Trois offres côte à côte, dont une mise en avant | [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge5/) | [📂 Voir le code](./Challenge5) |
+| Défi | Niveau | Ce qu'il faut réaliser | Code source |
+| :--- | :---: | :--- | :---: |
+| **1 — Carte QR code** | ⭐ | Une carte centrée au milieu de la page | [📂 Voir le code](./Challenge1) |
+| **2 — Profil et liens** | ⭐ | Une carte de profil avec cinq liens empilés | [📂 Voir le code](./Challenge2) |
+| **3 — En-tête et bannière** | ⭐⭐ | Un en-tête avec logo et menu, puis une bannière | [📂 Voir le code](./Challenge3) |
+| **4 — Page recette** | ⭐⭐⭐ | Une fiche recette en deux colonnes | [📂 Voir le code](./Challenge4) |
+| **5 — Grille de tarifs** | ⭐⭐⭐ | Trois offres côte à côte, dont une mise en avant | [📂 Voir le code](./Challenge5) |
 
 ---
 
 ## Défi 1 — Carte QR code
 
-**Niveau 1** · [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge1/) · [📂 Voir le code](./Challenge1)
+**Niveau 1** · [📂 Voir le code](./Challenge1)
 
 **Le défi.** Une petite carte qui invite à scanner un QR code, posée au centre exact de la page.
 
@@ -51,7 +51,7 @@ Reproduire fidèlement les cinq maquettes **en HTML et CSS uniquement** (pas de 
 
 ## Défi 2 — Profil et liens
 
-**Niveau 1** · [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge2/) · [📂 Voir le code](./Challenge2)
+**Niveau 1** · [📂 Voir le code](./Challenge2)
 
 **Le défi.** Une carte de profil qui rassemble vos liens, comme celles que l'on partage dans la bio d'un réseau social.
 
@@ -76,7 +76,7 @@ Reproduire fidèlement les cinq maquettes **en HTML et CSS uniquement** (pas de 
 
 ## Défi 3 — En-tête et bannière
 
-**Niveau 2** · [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge3/) · [📂 Voir le code](./Challenge3)
+**Niveau 2** · [📂 Voir le code](./Challenge3)
 
 **Le défi.** Le haut d'une page d'accueil : un en-tête avec un logo et un menu, puis une grande bannière qui invite à l'action.
 
@@ -105,7 +105,7 @@ Reproduire fidèlement les cinq maquettes **en HTML et CSS uniquement** (pas de 
 
 ## Défi 4 — Page recette
 
-**Niveau 3** *(le plus exigeant)* · [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge4/) · [📂 Voir le code](./Challenge4)
+**Niveau 3** *(le plus exigeant)* · [📂 Voir le code](./Challenge4)
 
 **Le défi.** Une fiche recette soignée, en deux colonnes. La difficulté est dans la mise en page : la photo et la présentation côte à côte, puis les ingrédients et les étapes côte à côte.
 
@@ -135,7 +135,7 @@ Reproduire fidèlement les cinq maquettes **en HTML et CSS uniquement** (pas de 
 
 ## Défi 5 — Grille de tarifs
 
-**Niveau 3** · [▶️ Afficher le résultat](https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/Challenge5/) · [📂 Voir le code](./Challenge5)
+**Niveau 3** · [📂 Voir le code](./Challenge5)
 
 **Le défi.** Trois offres sont présentées côte à côte, dont l'offre centrale est mise en avant. C'est le défi le plus difficile de la série : allez aussi loin que possible, et notez précisément ce qui vous bloque.
 
@@ -174,12 +174,6 @@ Reproduire fidèlement les cinq maquettes **en HTML et CSS uniquement** (pas de 
 └── Challenge5/         # Défi 5 — Grille de tarifs
 ```
 
-## 🚀 Voir les résultats en ligne
-
-Les liens **« Afficher le résultat »** pointent vers GitHub Pages. Pour les activer :
-
-1. Sur GitHub, ouvrir **Settings → Pages**.
-2. Dans **Source**, choisir **Deploy from a branch**, branche `main`, dossier `/ (root)`.
-3. Enregistrer : le site est publié sur `https://jeanmarc-rajaonarivelona.github.io/Challenge-web-1/`.
+## 🚀 Voir le résultat
 
 En local, il suffit d'ouvrir le fichier `ChallengeN/index.html` dans un navigateur.

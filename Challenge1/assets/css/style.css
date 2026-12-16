@@ -1,0 +1,83 @@
+/* ---------- Remise à zéro ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Page ---------- */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  color: #6b7280;
+  background-color: #e9ebf5;
+}
+
+/* ---------- Carte ---------- */
+.card {
+  width: 100%;
+  max-width: 320px;
+  padding: 16px 16px 24px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(30, 42, 90, 0.15);
+  text-align: center;
+}
+
+.card__qr {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  margin: 16px auto 0;
+}
+
+.card__title {
+  margin-top: 24px;
+  padding: 0 8px;
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.card__text {
+  margin-top: 12px;
+  padding: 0 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.card__divider {
+  margin: 20px 24px;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ---------- Logo HEI ---------- */
+.logo {
+  display: inline-block;
+  text-decoration: none;
+  color: #1e2a5a;
+}
+
+.logo__chevron,
+.logo__text {
+  display: inline-block;
+  vertical-align: middle; /* le chevron et le texte sur la même ligne */
+}
+
+.logo__chevron {
+  width: 24px;
+  height: 24px;
+  fill: #1e5bd8;
+}
+
+.logo__text {
+  font-size: 22px;
+  font-weight: bold;
+}
