@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Défi 3 — En-tête et bannière</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- ---------- En-tête ---------- -->
+    <header class="header">
+      <a class="logo" href="#">
+        <span class="logo__hei">HEI<span class="orange">ʼ</span></span>
+        <span class="logo__name">Club Photo HEI</span>
+      </a>
+
+      <nav>
+        <ul class="menu">
+          <li>
+            <a
+              class="menu__link menu__link--active"
+              href="#"
+              aria-current="page"
+              >Accueil</a
+            >
+          </li>
+          <li><a class="menu__link" href="#">Galerie</a></li>
+          <li><a class="menu__link" href="#">À propos</a></li>
+          <li><a class="menu__link" href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ---------- Bannière ---------- -->
+    <div class="banner">
+      <div class="banner__content">
+        <p class="banner__icon">
+          <span class="banner__line"></span>
+          <i class="fa-regular fa-camera" aria-hidden="true"></i>
+          <span class="banner__line"></span>
+        </p>
+
+        <h1 class="banner__title">
+          Le club photo de <span class="blue">HEI</span>
+        </h1>
+
+        <p class="banner__text">
+          Une sortie photo chaque samedi, ouverte à tous les étudiants.
+        </p>
+
+        <div class="banner__buttons">
+          <a class="btn btn--primary" href="#">
+            <i class="fa-solid fa-user-group" aria-hidden="true"></i>
+            Rejoindre le club
+          </a>
+          <a class="btn btn--secondary" href="#">
+            <i class="fa-regular fa-image" aria-hidden="true"></i>
+            Voir la galerie
+          </a>
+        </div>
+
+        <p class="banner__slogan-icon">
+          <span class="banner__line banner__line--long"></span>
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          <span class="banner__line banner__line--long"></span>
+        </p>
+        <p class="banner__slogan">Partager • Apprendre • Capturer</p>
+      </div>
+
+      <img
+        class="banner__illustration"
+        src="assets/images/appareil-photo.svg"
+        alt=""
+      />
+    </div>
+  </body>
+</html>
