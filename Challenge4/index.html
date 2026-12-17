@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Défi 4 — Page recette</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="recipe">
+      <!-- ---------- Haut : photo + présentation ---------- -->
+      <div class="recipe__top">
+        <img
+          class="recipe__photo"
+          src="assets/images/riz-au-lait-traditionnel.jpeg"
+          alt="Un bol de riz au lait saupoudré de cannelle, posé sur un torchon à côté de bâtons de cannelle"
+        />
+
+        <div class="recipe__intro">
+          <p class="recipe__tag">Recette</p>
+          <h1 class="recipe__title">Riz au lait</h1>
+          <p class="recipe__text">
+            Un dessert classique, simple et réconfortant, parfait pour toutes
+            les occasions.
+          </p>
+
+          <ul class="infos">
+            <li class="infos__item">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              <strong class="infos__value">15 min</strong>
+              <span class="infos__label">Préparation</span>
+            </li>
+            <li class="infos__item">
+              <i class="fa-solid fa-kitchen-set" aria-hidden="true"></i>
+              <strong class="infos__value">35 min</strong>
+              <span class="infos__label">Cuisson</span>
+            </li>
+            <li class="infos__item">
+              <i class="fa-solid fa-user-group" aria-hidden="true"></i>
+              <strong class="infos__value">4 pers.</strong>
+              <span class="infos__label">Portions</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ---------- Bas : ingrédients + étapes ---------- -->
+      <div class="recipe__bottom">
+        <section class="recipe__section">
+          <h2 class="recipe__subtitle">Ingrédients</h2>
+          <ul class="ingredients">
+            <li>200 g de riz rond</li>
+            <li>1 L de lait entier</li>
+            <li>100 g de sucre</li>
+            <li>1 gousse de vanille</li>
+            <li>Une pincée de sel</li>
+          </ul>
+        </section>
+
+        <section class="recipe__section recipe__section--steps">
+          <h2 class="recipe__subtitle">Étapes</h2>
+          <ol class="steps">
+            <li class="steps__item">
+              Faites cuire le riz dans le lait avec la gousse de vanille.
+            </li>
+            <li class="steps__item">
+              Ajoutez le sucre et laissez mijoter à feu doux.
+            </li>
+            <li class="steps__item">Servez tiède ou froid.</li>
+          </ol>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

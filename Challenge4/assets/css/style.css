@@ -1,0 +1,204 @@
+/* ---------- Remise à zéro ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Page ---------- */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3b3f4a;
+  background-color: #f4efe8;
+}
+
+/* ---------- Fiche recette ---------- */
+.recipe {
+  width: 100%;
+  max-width: 760px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(60, 40, 20, 0.12);
+}
+
+/* ---------- Haut : photo à gauche, présentation à droite ---------- */
+.recipe__top {
+  display: grid;
+  grid-template-columns: 260px 1fr; /* photo plus étroite, présentation à côté */
+  gap: 28px;
+  align-items: center;
+}
+
+.recipe__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1; /* une photo carrée, quelle que soit l'image */
+  object-fit: cover; /* l'image remplit le carré sans être déformée */
+  border-radius: 16px;
+}
+
+.recipe__tag {
+  display: inline-block; /* la pastille prend la largeur du mot, pas toute la ligne */
+  padding: 6px 16px;
+  border-radius: 20px;
+  background-color: #fdebd3;
+  color: #d9730d;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.recipe__title {
+  margin-top: 12px;
+  font-size: 36px;
+  font-weight: 900;
+  color: #1e2a5a;
+}
+
+.recipe__text {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ---------- Les trois informations ---------- */
+.infos {
+  display: flex; /* les trois informations côte à côte */
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #ece6dd;
+  list-style: none;
+}
+
+.infos__item {
+  flex: 1; /* trois parts égales */
+  padding: 0 16px;
+  border-left: 1px solid #ece6dd; /* le filet de séparation */
+}
+
+/* pas de filet avant la première information */
+.infos__item:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.infos__item i {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 18px;
+  color: #1e2a5a;
+}
+
+.infos__value {
+  display: block;
+  font-size: 16px;
+  color: #1e2a5a;
+}
+
+.infos__label {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #8a8f99;
+}
+
+/* ---------- Bas : ingrédients à gauche, étapes à droite ---------- */
+.recipe__bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #ece6dd;
+}
+
+/* le filet vertical entre les deux colonnes */
+.recipe__section--steps {
+  padding-left: 32px;
+  border-left: 1px solid #ece6dd;
+}
+
+.recipe__subtitle {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #1e2a5a;
+}
+
+/* ---------- Ingrédients : puces orange ---------- */
+.ingredients {
+  list-style: none;
+}
+
+.ingredients li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.ingredients li::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 12px;
+  vertical-align: middle;
+  border-radius: 50%;
+  background-color: #f59e0b;
+}
+
+/* ---------- Étapes : numéros dans des pastilles ---------- */
+.steps {
+  list-style: none; /* on cache les numéros d'origine… */
+  counter-reset: step; /* …et on crée notre propre compteur */
+}
+
+.steps__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  counter-increment: step;
+}
+
+.steps__item::before {
+  content: counter(step); /* 1, 2, 3 */
+  flex-shrink: 0; /* la pastille reste ronde même si le texte est long */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #fdebd3;
+  color: #d9730d;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ---------- Petits écrans : une seule colonne ---------- */
+@media (max-width: 700px) {
+  .recipe {
+    padding: 20px;
+  }
+
+  .recipe__top,
+  .recipe__bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe__photo {
+    max-width: 260px;
+  }
+
+  .recipe__section--steps {
+    padding-left: 0;
+    border-left: none;
+  }
+}
