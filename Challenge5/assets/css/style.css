@@ -1,0 +1,243 @@
+/* ---------- Remise à zéro ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Page ---------- */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 32px 24px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e2a5a;
+
+  /* fond bleu très clair + deux taches décoratives dans les coins */
+  background-color: #f3f6fd;
+  background-image:
+    radial-gradient(circle at 0% 100%, #e3e9fb 0, #e3e9fb 180px, transparent 181px),
+    radial-gradient(circle at 100% 0%, #fdf1dc 0, #fdf1dc 140px, transparent 141px);
+}
+
+/* ---------- En-tête : badge + titre ---------- */
+.pricing {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.pricing__badge {
+  display: inline-block; /* la pastille prend la largeur du texte */
+  padding: 6px 16px;
+  border-radius: 20px;
+  background-color: #fdebd3;
+  color: #d9730d;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.pricing__title {
+  margin-top: 14px;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #0f1f4b;
+}
+
+/* ---------- Les trois offres côte à côte ---------- */
+.pricing__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  align-items: stretch; /* les trois cartes ont la même hauteur… */
+  margin-top: 56px;
+  text-align: left;
+}
+
+/* ---------- Une carte ---------- */
+.plan {
+  display: flex;
+  flex-direction: column; /* le contenu empilé, pour pouvoir pousser le bouton en bas */
+  align-items: center;
+  padding: 28px 24px;
+  background-color: #ffffff;
+  border: 1px solid #e3e8f4;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(30, 42, 90, 0.08);
+}
+
+/* L'offre mise en avant : fond sombre et carte plus haute */
+.plan--featured {
+  margin: -24px 0; /* …puis celle du milieu dépasse de 24 px en haut et en bas */
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-color: #141c45;
+  border-color: #141c45;
+  color: #ffffff;
+  box-shadow: 0 20px 40px rgba(20, 28, 69, 0.35);
+}
+
+.plan__icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+.plan__icon--green {
+  background-color: #e3f5ea;
+  color: #2f9e5b;
+}
+
+.plan__icon--yellow {
+  background-color: #2a3466;
+  color: #fbbf24;
+}
+
+.plan__icon--purple {
+  background-color: #eee8fd;
+  color: #7c5cf2;
+}
+
+.plan__name {
+  margin-top: 14px;
+  font-size: 20px;
+}
+
+.plan__price {
+  margin-top: 12px;
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.plan__period {
+  font-size: 18px;
+  font-weight: normal;
+}
+
+/* ---------- Avantages ---------- */
+.plan__features {
+  flex: 1; /* la liste prend toute la place libre : le bouton descend en bas */
+  align-self: stretch;
+  margin-top: 20px;
+  list-style: none;
+}
+
+.plan__features li {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.plan__features i {
+  width: 16px;
+  margin-right: 10px;
+}
+
+.plan__features--green i {
+  color: #2f9e5b;
+}
+
+.plan__features--yellow i {
+  color: #fbbf24;
+}
+
+.plan__features--blue i {
+  color: #3b6fe0;
+}
+
+.plan--featured .plan__features li {
+  color: #d6dcf2;
+}
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: block;
+  align-self: stretch; /* toute la largeur de la carte */
+  margin-top: 16px;
+  padding: 12px;
+  border: 2px solid #1e2a5a;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #1e2a5a;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  background-color: #1e2a5a;
+  color: #ffffff;
+}
+
+.btn--yellow {
+  background-color: #fbbf24;
+  border-color: #fbbf24;
+  color: #141c45;
+}
+
+.btn--yellow:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #141c45;
+}
+
+/* ---------- Focus au clavier (touche Tab) ---------- */
+.btn:focus-visible {
+  outline: 3px solid #3b6fe0;
+  outline-offset: 3px;
+}
+
+.btn--yellow:focus-visible {
+  outline-color: #fbbf24;
+}
+
+/* ---------- Petits écrans : les offres empilées ---------- */
+@media (max-width: 760px) {
+  .pricing__title {
+    font-size: 28px;
+  }
+
+  .pricing__title br {
+    display: none; /* le titre revient à la ligne tout seul */
+  }
+
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin: 32px auto 0;
+  }
+
+  .plan--featured {
+    margin: 0; /* empilées, la carte n'a plus besoin de dépasser */
+  }
+}
+
+/*
+  ---------- Ce qui a résisté, et comment je l'ai contourné ----------
+
+  1. Rendre la carte du milieu plus haute sans décaler les deux autres :
+     avec align-items: center les cartes n'avaient plus la même hauteur.
+     J'ai gardé align-items: stretch (trois cartes de même hauteur), puis
+     ajouté une marge négative (margin: -24px 0) à la carte du milieu : elle
+     dépasse en haut et en bas, et les deux autres ne bougent pas.
+
+  2. Aligner les trois boutons en bas, alors que les cartes n'ont pas le même
+     nombre d'avantages (2 ou 3) : chaque carte est en flex-direction: column
+     et la liste a flex: 1. Elle prend toute la place libre et pousse le
+     bouton tout en bas.
+
+  3. La marge négative faisait chevaucher la carte du milieu et le titre :
+     j'ai augmenté le margin-top de la grille (56 px) pour laisser la place.
+
+  4. Le focus : outline bleu sur fond clair, mais invisible sur la carte
+     sombre. Le bouton jaune a donc un contour jaune.
+*/

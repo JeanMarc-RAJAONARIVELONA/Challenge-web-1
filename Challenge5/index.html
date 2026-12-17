@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Défi 5 — Grille de tarifs</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="pricing">
+      <!-- ---------- Badge + titre ---------- -->
+      <p class="pricing__badge">Nos offres</p>
+      <h1 class="pricing__title">
+        Choisissez la formule<br />
+        qui vous correspond
+      </h1>
+
+      <!-- ---------- Les trois offres ---------- -->
+      <div class="pricing__grid">
+        <!-- Offre Découverte -->
+        <section class="plan">
+          <span class="plan__icon plan__icon--green">
+            <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+          </span>
+          <h2 class="plan__name">Découverte</h2>
+          <p class="plan__price">Gratuit</p>
+          <ul class="plan__features plan__features--green">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Accès aux ressources</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Communauté</li>
+          </ul>
+          <a class="btn" href="#">Commencer</a>
+        </section>
+
+        <!-- Offre Étudiant : mise en avant -->
+        <section class="plan plan--featured">
+          <span class="plan__icon plan__icon--yellow">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </span>
+          <h2 class="plan__name">Étudiant</h2>
+          <p class="plan__price">49€<span class="plan__period">/an</span></p>
+          <ul class="plan__features plan__features--yellow">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Cours en ligne</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Projets pratiques</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Support dédié</li>
+          </ul>
+          <a class="btn btn--yellow" href="#">Choisir cette offre</a>
+        </section>
+
+        <!-- Offre Premium -->
+        <section class="plan">
+          <span class="plan__icon plan__icon--purple">
+            <i class="fa-solid fa-gem" aria-hidden="true"></i>
+          </span>
+          <h2 class="plan__name">Premium</h2>
+          <p class="plan__price">99€<span class="plan__period">/an</span></p>
+          <ul class="plan__features plan__features--blue">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Toute l'offre Étudiant</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Mentorat personnalisé</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Accès anticipé</li>
+          </ul>
+          <a class="btn" href="#">Choisir cette offre</a>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
